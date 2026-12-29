@@ -1,4 +1,4 @@
-<img width="651" height="541" alt="Screenshot from 2026-11-18 13-54-19" src="https://github.com/user-attachments/assets/57c7864c-7e06-4d70-917e-e1a0510a0d3b" />
+
 # UART-FIFO: RTL Design and RTL-to-GDSII Implementation Using OpenLane 2
 
 ## Project Overview
