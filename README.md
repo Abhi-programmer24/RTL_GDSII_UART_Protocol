@@ -61,6 +61,9 @@ The following stages were performed:
 7. **Physical Verification:** Evaluated the generated layout using the available physical verification tools.
 8. **GDSII Generation:** Generated the final physical layout database.
 
+   <img width="1854" height="933" alt="Screenshot from 2026-11-03 23-38-11" src="https://github.com/user-attachments/assets/d1ef583c-ab6d-496a-b8ea-fa0cb968e9b8" />
+
+
 ## Baseline vs FIFO-Enhanced Architecture
 
 A baseline UART implementation was compared against the enhanced UART-FIFO architecture to understand the hardware overhead introduced by additional buffering.
@@ -68,6 +71,9 @@ A baseline UART implementation was compared against the enhanced UART-FIFO archi
 The comparison highlighted the increase in standard-cell instance count and physical area resulting from the inclusion of dedicated TX and RX FIFO storage.
 
 This provided practical insight into the trade-off between improved data buffering capabilities and the additional silicon area required for hardware implementation.
+
+<img width="1854" height="933" alt="Screenshot from 2026-11-03 23-44-57" src="https://github.com/user-attachments/assets/ade7aa42-587a-4987-8da4-f546281aa360" />
+
 
 ## Tools and Technologies
 
@@ -97,3 +103,10 @@ This provided practical insight into the trade-off between improved data bufferi
 The project successfully progressed through the RTL-to-GDSII implementation flow, producing a physical layout for the FIFO-enhanced UART architecture.
 
 The project also includes a baseline-versus-FIFO implementation comparison to demonstrate the physical design implications of incorporating dedicated data buffers into a UART system.
+
+<img width="1491" height="365" alt="Screenshot from 2026-11-03 23-59-59" src="https://github.com/user-attachments/assets/5b9aab48-73e7-4707-bd9b-19122e43d21e" />
+
+
+
+<img width="1854" height="933" alt="Screenshot from 2026-11-03 23-48-55" src="https://github.com/user-attachments/assets/cdb8d396-99a4-4369-88b1-705d11e5dea7" />
+
